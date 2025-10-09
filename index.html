@@ -3,58 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>منتجاتنا - المتجر الصحي</title>
+  <title>LEVEL UP 08</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    body{font-family:"Cairo",sans-serif;direction:rtl;margin:0;padding:0;background:#f6f8fb;color:#222}
-    header{background:#0d6efd;color:#fff;text-align:center;padding:20px}
-    .container{max-width:1000px;margin:20px auto;padding:20px;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
-    h1,h2{text-align:center}
-    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:20px}
-    .card{border:1px solid #ddd;border-radius:10px;overflow:hidden;background:#fff;text-align:center;padding:10px}
-    .card img{width:100%;height:200px;object-fit:cover}
-    .price{color:#28a745;font-weight:bold;margin:5px 0}
-    .btn{display:inline-block;background:#25d366;color:#fff;padding:10px 15px;border-radius:5px;text-decoration:none}
-    footer{text-align:center;padding:15px;font-size:14px;color:#555;margin-top:20px}
+    :root{
+      --bg-dark:#1a0633;   /* بنفسجي غامق من الشعار */
+      --neon-pink:#ff39a8;
+      --neon-cyan:#00f0e6;
+      --card:#0f0b1a;
+      --muted:#cbd5e1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;background:linear-gradient(180deg,var(--bg-dark),#2b0a4b);color:var(--muted);direction:rtl}
+    /* Sticky header with logo */
+    header{position:sticky;top:0;z-index:1000;background:rgba(10,4,25,0.55);backdrop-filter:blur(6px);
+      border-bottom:1px solid rgba(255,255,255,0.04)}
+    .nav{max-width:1200px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{height:56px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .brand h1{margin:0;color:#fff;font-size:18px;letter-spacing:1px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;padding:8px;border-radius:8px;font-weight:600}
+    nav a:hover{color:#fff;background:rgba(255,255,255,0.03)}
+    .socials{margin-left:auto;display:flex;gap:8px}
+    .socials a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px}
+    /* Hero */
+    .hero{max-width:1200px;margin:28px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:14px;display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center}
+    .hero .left h2{color:linear-gradient; font-size:28px;margin:0 0 8px;color:#fff}
+    .kicker{display:inline-block;padding:6px 10px;background:linear-gradient(90deg,var(--neon-pink),var(--neon-cyan));color:#120017;border-radius:999px;font-weight:700;margin-bottom:12px}
+    .cta{margin-top:14px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .primary{background:linear-gradient(90deg,var(--neon-pink),var(--neon-cyan));color:#120017}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .hero .right img{width:100%;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+    /* sections list */
+    .sections{max-width:1200px;margin:18px auto;display:flex;gap:12px;flex-wrap:wrap;padding:0 16px}
+    .tile{flex:1;min-width:210px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;text-align:center;transition:transform .3s, box-shadow .3s}
+    .tile:hover{transform:translateY(-8px);box-shadow:0 18px 48px rgba(0,0,0,0.45)}
+    .tile h3{margin:6px 0;color:#fff}
+    .tile p{margin:0;color:var(--muted)}
+    footer{text-align:center;padding:22px;color:var(--muted);margin-top:26px}
+    /* small responsive */
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}.socials{display:none}}
   </style>
 </head>
 <body>
-  <header>
-    <h1>المتجر الصحي بشار</h1>
-    <p>منتجات طبيعية وصحية بجودة عالية</p>
-  </header>
 
-  <div class="container">
-    <h2>منتجاتنا</h2>
-    <div class="products">
-      <div class="card">
-        <img src="https://via.placeholder.com/300x200" alt="منتج 1">
-        <h3>خبز الشعير الصحي</h3>
-        <p class="price">250 دج</p>
-        <p>خالٍ من السكر وغني بالألياف.</p>
-        <a class="btn" href="https://wa.me/2136XXXXXXXX">اطلب الآن عبر واتساب</a>
-      </div>
-
-      <div class="card">
-        <img src="https://via.placeholder.com/300x200" alt="منتج 2">
-        <h3>كوكيز الشوفان بالعسل</h3>
-        <p class="price">200 دج</p>
-        <p>كوكيز طبيعي بالعسل والشوفان.</p>
-        <a class="btn" href="https://wa.me/2136XXXXXXXX">اطلب الآن عبر واتساب</a>
-      </div>
-
-      <div class="card">
-        <img src="https://via.placeholder.com/300x200" alt="منتج 3">
-        <h3>كعك صحي بالشوفان</h3>
-        <p class="price">300 دج</p>
-        <p>خالي من الزيوت المهدرجة.</p>
-        <a class="btn" href="https://wa.me/2136XXXXXXXX">اطلب الآن عبر واتساب</a>
+<header>
+  <div class="nav">
+    <div class="logo">
+      <img src="logo.png" alt="LEVEL UP 08">
+      <div class="brand">
+        <h1>LEVEL UP 08</h1>
+        <div style="font-size:12px;color:var(--muted)">متجر الأجهزة والألعاب</div>
       </div>
     </div>
-  </div>
 
-  <footer>
-    © <span id="year"></span> المتجر الصحي بشار — جميع الحقوق محفوظة
-  </footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+    <nav>
+      <a href="consoles.html">Consoles</a>
+      <a href="accessories.html">Accessoires</a>
+      <a href="subscriptions.html">Abonnement</a>
+      <a href="games.html">GAMES</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+
+    <div class="socials">
+      <a href="https://www.facebook.com/profile.php?id=61581482619675" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/level_up08000/" target="_blank">Instagram</a>
+      <a href="https://tiktok.com/@level.up.08" target="_blank">TikTok</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="left">
+      <div class="kicker">أحدث العروض — LEVEL UP 08</div>
+      <h2 style="color:#fff">أجهزة، ألعاب، ملحقات واشتراكات — كل ما يحتاجه اللاعب</h2>
+      <p style="color:var(--muted)">نقدّم مجموعة واسعة من PlayStation, Nintendo و Xbox مع أفضل الأسعار وخدمة توصيل محلية.</p>
+      <div class="cta">
+        <a class="btn primary" href="consoles.html">تصفح الأجهزة</a>
+        <a class="btn ghost" href="contact.html">اطلب عبر واتساب</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <img src="logo.png" alt="LEVEL UP 08">
+    </div>
+  </section>
+
+  <div class="sections">
+    <a class="tile" href="consoles.html"><h3>Consoles</h3><p>PlayStation — Nintendo — Xbox</p></a>
+    <a class="tile" href="accessories.html"><h3>Accessoires</h3><p>يد تحكم، سماعات، ملحقات</p></a>
+    <a class="tile" href="subscriptions.html"><h3>Abonnement</h3><p>بطاقات مسبقة، اشتراكات</p></a>
+    <a class="tile" href="games.html"><h3>GAMES</h3><p>ألعاب لجميع الأجهزة</p></a>
+  </div>
+</main>
+
+<footer>
+  © <span id="y"></span> LEVEL UP 08 — تابعنا على السوشيال ميديا
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
