@@ -9,6 +9,10 @@
     *{box-sizing:border-box}body{margin:0;font-family:'Cairo',sans-serif;background:linear-gradient(180deg,var(--bg),#2b0a4b);color:var(--muted);direction:rtl}
     header{position:sticky;top:0;background:rgba(10,4,25,0.6);padding:10px 16px;display:flex;align-items:center;gap:12px;z-index:1000}
     header img{height:48px;border-radius:8px}
+    main{max-width:1000px;margin:20px auto;padding:0 16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;text-align:center}
+  .btn{display:inline-block;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,#ff39a8,#00f0e6);color:#120017;text-decoration:none;font-weight:700}
     header nav{margin-right:12px}
     header a{color:var(--muted);text-decoration:none;margin-left:10px;padding:6px;border-radius:8px}
     main{max-width:1200px;margin:20px auto;padding:0 16px}
